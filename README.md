@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0520-detect-capital](https://github.com/vikasnayak013/leetcode---solution/tree/master/0520-detect-capital) |
+| [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vikasnayak013/leetcode---solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/vikasnayak013/leetcode---solution/tree/master/2129-capitalize-the-title) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
+## Stack
+|  |
+| ------- |
+| [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
 <!---LeetCode Topics End-->
