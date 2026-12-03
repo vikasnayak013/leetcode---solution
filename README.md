@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0520-detect-capital](https://github.com/vikasnayak013/leetcode---solution/tree/master/0520-detect-capital) |
+| [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vikasnayak013/leetcode---solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/vikasnayak013/leetcode---solution/tree/master/2129-capitalize-the-title) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikasnayak013/leetcode---solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 ## Binary Search
 |  |
 | ------- |
@@ -80,5 +82,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
