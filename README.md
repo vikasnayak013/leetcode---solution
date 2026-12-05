@@ -19,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Array
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vikasnayak013/leetcode---solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikasnayak013/leetcode---solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
 ## Two Pointers
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -94,4 +98,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vikasnayak013/leetcode---solution/tree/master/0004-median-of-two-sorted-arrays) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
