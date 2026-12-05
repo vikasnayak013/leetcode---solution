@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikasnayak013/leetcode---solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
+| [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
+| [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+| [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
