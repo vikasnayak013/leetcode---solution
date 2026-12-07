@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Array
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,10 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Number Theory
 |  |
 | ------- |
@@ -121,4 +125,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+## Backtracking
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
