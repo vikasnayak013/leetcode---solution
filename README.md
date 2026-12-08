@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vikasnayak013/leetcode---solution/tree/master/0001-two-sum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/vikasnayak013/leetcode---solution/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## String
 |  |
 | ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/vikasnayak013/leetcode---solution/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0520-detect-capital](https://github.com/vikasnayak013/leetcode---solution/tree/master/0520-detect-capital) |
 | [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
@@ -153,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vikasnayak013/leetcode---solution/tree/master/0207-course-schedule) |
+## Sliding Window
+|  |
+| ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/vikasnayak013/leetcode---solution/tree/master/0438-find-all-anagrams-in-a-string) |
 <!---LeetCode Topics End-->
