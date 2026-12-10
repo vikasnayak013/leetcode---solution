@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vikasnayak013/leetcode---solution/tree/master/0001-two-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/vikasnayak013/leetcode---solution/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/vikasnayak013/leetcode---solution/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## String
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/vikasnayak013/leetcode---solution/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikasnayak013/leetcode---solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
+| [0496-next-greater-element-i](https://github.com/vikasnayak013/leetcode---solution/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/vikasnayak013/leetcode---solution/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/vikasnayak013/leetcode---solution/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/vikasnayak013/leetcode---solution/tree/master/1544-make-the-string-great) |
 ## Simulation
@@ -165,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/vikasnayak013/leetcode---solution/tree/master/0074-search-a-2d-matrix) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/vikasnayak013/leetcode---solution/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
