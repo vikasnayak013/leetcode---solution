@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0693-binary-number-with-alternating-bits](https://github.com/vikasnayak013/leetcode---solution/tree/master/0693-binary-number-with-alternating-bits) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Depth-First Search
 |  |
