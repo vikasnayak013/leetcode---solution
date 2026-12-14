@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/vikasnayak013/leetcode---solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/vikasnayak013/leetcode---solution/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vikasnayak013/leetcode---solution/tree/master/0015-3sum) |
+| [0066-plus-one](https://github.com/vikasnayak013/leetcode---solution/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/vikasnayak013/leetcode---solution/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikasnayak013/leetcode---solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/vikasnayak013/leetcode---solution/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/vikasnayak013/leetcode---solution/tree/master/0204-count-primes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
