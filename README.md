@@ -180,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/vikasnayak013/leetcode---solution/tree/master/0724-find-pivot-index) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/vikasnayak013/leetcode---solution/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
