@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/vikasnayak013/leetcode---solution/tree/master/2129-capitalize-the-title) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vikasnayak013/leetcode---solution/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/vikasnayak013/leetcode---solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3894-traffic-signal-color](https://github.com/vikasnayak013/leetcode---solution/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/vikasnayak013/leetcode---solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/vikasnayak013/leetcode---solution/tree/master/1201-ugly-number-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/vikasnayak013/leetcode---solution/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3894-traffic-signal-color](https://github.com/vikasnayak013/leetcode---solution/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/vikasnayak013/leetcode---solution/tree/master/0844-backspace-string-compare) |
+| [3894-traffic-signal-color](https://github.com/vikasnayak013/leetcode---solution/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
